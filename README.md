@@ -10,6 +10,11 @@ A smart door reminder system combining digital logic and embedded systems.
 - **Semester:** Fall 2026
 - **Completed:** December 2026
 -------------------------------------------------------------------------------------------------------------------------
+## Project Demonstration
+[Watch the Project Demonstration Video](https://drive.google.com/file/d/19vpXX23c8JSaCd5vdEctObe6TMfxO8HT/view?usp=sharing) 
+
+-------------------------------------------------------------------------------------------------------------------------
+
 ## 1. Project Overview
 The Smart Door Reminder is an individual engineering project designed and 
 developed for the Digital Logic course at Texas State University.
