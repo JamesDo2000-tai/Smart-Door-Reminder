@@ -87,13 +87,8 @@ test individual components, and combine hardware with Arduino programming.
 This project also helped me improve my problem-solving skills and ability to learn independently.
 
 ## 9. Project Documentation
-- Circuit Schematics
-- Initial Prototype
-- Hardware Development Photos
-- Complete System Design
-- Arduino Source Code
-- Technical Documentation
-- Final Project Demonstration
+- [Final Project Report (PDF)](PROJECT%20REPORT%20JAMESDO.pdf)
+- [Supplemental Files (PDF)](SUPPLEMENTAL%20PROJECT%20JAMESDO.pdf)
 
 ## 10. Future Improvements
 I would like to upgrade the Smart Door Reminder into a Smart Automatic Door Closing and Locking System.
