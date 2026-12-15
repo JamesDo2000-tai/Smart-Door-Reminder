@@ -88,7 +88,7 @@ This project also helped me improve my problem-solving skills and ability to lea
 
 ## 9. Project Documentation
 - [Final Project Report (PDF)](PROJECT%20REPORT%20JAMESDO.pdf)
-- [Supplemental Files (PDF)](SUPPLEMENTAL%20PROJECT%20JAMESDO.pdf)
+- [Supplemental Files (PDF)](https://github.com/JamesDo2000-tai/Smart-Door-Reminder/blob/main/SUPPLEMENTAl%20PROJECT%20JAMESDO.pdf)
 
 ## 10. Future Improvements
 I would like to upgrade the Smart Door Reminder into a Smart Automatic Door Closing and Locking System.
